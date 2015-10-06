@@ -20,9 +20,9 @@
 
 # Example email to trainees
 
-> Hi bootcampers,
+> Hi,
 
-> This Thursday you will receive training in "computations" in the Minddistrict-platform. Computations can be used to do calculations and make graphs with the data that comes out of questionnaires and other Minddistrict content-tools. I'd like to ask you to take the following steps to prepare yourself for this training:
+> You will receive training in "computations" in the Minddistrict-platform. Computations can be used to do calculations and make graphs with the data that comes out of questionnaires and other Minddistrict content-tools. I'd like to ask you to take the following steps to prepare yourself for this training:
 
 > 1. Example questionnaires
 >
