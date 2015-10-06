@@ -32,9 +32,7 @@
 > 
 > We're going to write a lot of JavaScript code. We're going to write this in the Minddistrict-platform. It's common to want to put some lines of code aside for a moment, or save some code for later viewing. This is something that is more easily done outside of the Minddistrict-platform. The viewing and saving of code is best done in an editor specifically made for this. Please install an editor onto your computer so you can do this.
 
-> For Mac computers I recommend Atom: https://atom.io/
-> For Windows computer I recommend Notepad++: https://notepad-plus-plus.org/
-> Both are free (and open source) programs.
+> For Mac computers I recommend Atom: https://atom.io . For Windows computers I recommend Notepad++: https://notepad-plus-plus.org . Both are free (and open source) programs.
 
 > If you save a computation in an editor and give the file a name with the .js extension the editor will even show syntax highlighting for your code.
 
