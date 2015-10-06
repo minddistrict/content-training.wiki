@@ -20,13 +20,13 @@
 
 # Example email to trainees
 
-> Hi,
+> Hi bootcampers,
 
-> Next week you will receive training in "computations" in the Minddistrict-platform. Computations can be used to do calculations and make graphs with the data that comes out of questionnaires and other Minddistrict content-tools. I'd like to ask you to take the following steps to prepare yourself for this training:
+> This Thursday you will receive training in "computations" in the Minddistrict-platform. Computations can be used to do calculations and make graphs with the data that comes out of questionnaires and other Minddistrict content-tools. I'd like to ask you to take the following steps to prepare yourself for this training:
 
 > 1. Example questionnaires
 >
-> You may have a questionnaire or other psychological tool that you want to do calculations with. You may want to do some averaging or other statistical calculations, alternatively you may want to ask certain questions only under certain conditions. To make sure we can work with your example smoothly please write a short description, in English, of your example. If the questionnaire has 50 questions and you want the average of the answers, pick only 3, creating a computation for three questions is equally complex as it is for 50. 
+> You may have a questionnaire or other psychological tool that you want to do calculations with. You may want to do some averaging or other statistical calculations, alternatively you may want to ask certain questions only under certain conditions. To make sure we can work with your example smoothly, please write a short description of your example in English. If the questionnaire has 50 questions and you want the average of the answers, pick only 3. Creating a computation for three questions is equally complex as it is for 50. 
 
 > 2. Install an editor
 > 
