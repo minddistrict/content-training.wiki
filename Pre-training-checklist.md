@@ -1,4 +1,5 @@
-h1. Week before the training
+# Week before the training
+
 * pick a Minddistrict-platform in which the trainees can work
 * reserve a room for the training
 * create admin accounts for the trainer(s)
@@ -11,12 +12,13 @@ h1. Week before the training
 * make sure each trainee knows what "rescaling" is, outside of computations
 * double check that all examples in the wiki still work
 
-h1. Day before the training
+# Day before the training
+
 * set the training environment locale to English
 * create a chatroom for the trainees and trainers
 * send link of the content-training wiki to this chatroom
 
-h1. Example email to trainees
+# Example email to trainees
 
 Hi,
 
