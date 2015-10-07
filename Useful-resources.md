@@ -1,0 +1,18 @@
+This page will list resources that can be useful when writing computations. As computations are written in the JavaScript language these resources naturally focus on that.
+
+# General JavaScript documentation
+Mozilla provides an excellent and complete reference to JavaScript: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference
+
+- [How does rounding work exactly?](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/toFixed)
+- [The for loop](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for)
+
+etcetera
+
+# Check your code
+
+http://jshint.com can check your code for errors and will give you friendlier output than the editor inside the Minddistrict-platform.
+
+# Coding standards
+
+- [An example of a JavaScript coding standard](http://javascript.crockford.com/code.html)
+- [Google's JavaScript coding standard](https://google.github.io/styleguide/javascriptguide.xml)
