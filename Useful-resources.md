@@ -1,5 +1,9 @@
 This page will list resources that can be useful when writing computations. As computations are written in the JavaScript language these resources naturally focus on that.
 
+# Learning JavaScript in general
+
+The Eloquent JavaScript site (and free book) are a nice slow introduction to JavaScript and programming in general. http://eloquentjavascript.net
+
 # General JavaScript documentation
 Mozilla provides an excellent and complete reference to JavaScript: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference
 
