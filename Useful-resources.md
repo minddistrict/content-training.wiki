@@ -16,6 +16,10 @@ etcetera
 
 http://jshint.com can check your code for errors and will give you friendlier output than the editor inside the Minddistrict-platform.
 
+# Automatically indenting your code
+
+You can "beautify" your code so it has all the correct indents by using http://jsbeautifier.org/
+
 # Coding standards
 
 - [An example of a JavaScript coding standard](http://javascript.crockford.com/code.html)
