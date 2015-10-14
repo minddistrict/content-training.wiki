@@ -68,3 +68,12 @@ This error is given when a variable name is used but never initialized.
             return total;
         }
     };
+
+The solution is to initialize the variable using
+
+    var total;
+
+# What does the error "Unknown computation API" mean?
+This error does not give you a lot of information. It does tell you that the JavaScript itself is valid, so there are no missing braces or semicolons. The problem is basically that the computation "machine" cannot use this computation.
+
+The solution here is to make the problem smaller.
