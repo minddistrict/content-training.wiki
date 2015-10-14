@@ -253,23 +253,3 @@ If you have multiple computations that you want to execute you can do something 
         }
     }
 
-# Common JavaScript error values
-
-You may get some of the following values when you console.log() a variable. 
-
-## undefined
-This is a very common one. You can get this when you console.log() a variable that has been initialized but does not have a value.
-
-    var foo; // initialized
-    console.log(foo);  // undefined
-
-## NaN
-This means "Not A Number". 
-https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/NaN
-
-## typeof
-It's quite common to mix up the types of a variable. When you have a string instead of a number. To check the "type" of a variable you can use JavaScript's "typeof".
-
-    var foo;
-    foo = 3;
-    console.log(typeof foo);
