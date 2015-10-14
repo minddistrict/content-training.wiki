@@ -1,0 +1,28 @@
+# How do I make a computation return multiple things?
+This is possible but this is hard to understand so we advise against it.
+
+In general: if you want to calculate multiple things create a separate computation for each thing.
+
+# Why is my computation not working?
+"Not working" is very general. It's better to say something like:
+
+* none of my computations are giving a result
+* a specific computation is not giving a result
+* a specific computation is not giving the expected result
+
+If you have this problem you can take the following steps, and for every step check if you get the output you expect.
+
+* save what you have now in a separate file (use your JavaScript editor for this)
+* put your computation in http://jshint.com/ and fix any "complaints" it has
+* improve the layout of your computation
+* now make the problem smaller: create a new piece of content with only the fields you need and only the one computation that is not working
+* now make the problem even smaller (divide and conquer); halfway in the computation return what you have at that moment and comment out the rest of the computation. If the computation now returns the value that you expect you know the problem is in the second half. If the computation returns a value you don't expect the problem will be in the first half (there can still be other problems in the second half of course).
+* keep dividing until you find the line that is causing the problem
+* if you don't understand the problem, use Google
+* if that doesn't help then ask someone to help you
+
+# JSHint tells me there's an error at line X but that line looks good, what's wrong?
+Most of the time when JSHint reports an error and there's nothing wrong with the line reported the problem is in the lines before it. This can be one line up (when you forget a semicolon for example) or a bunch of lines up (when you forgot a curly brace for example).
+
+# I don't understand the error
+First of all: **read the error carefully**, really try to understand each word and the relation between them. These errors can definitely be puzzling sometimes, but they can definitely help you fix your problem.
