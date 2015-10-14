@@ -3,6 +3,13 @@ This is possible but this is hard to understand so we advise against it.
 
 In general: if you want to calculate multiple things create a separate computation for each thing.
 
+# Can I use the result of one computation from another?
+No, we don't support this.
+
+This is a common question. An example is when you want to have a total _and_ an average for a couple of fields. To calculate the average you also need the total. Ideally you would use the total computation inside of the average, but this is currently not supported.
+
+Although this is currently _technically_ possible we don't support it so the fact that it works now is no guarantee that it will keep working. If you release a piece of content that uses this, that content may stop working at any time and you don't want that.
+
 # Why is my computation not working?
 "Not working" is very general. It's better to say something like:
 
