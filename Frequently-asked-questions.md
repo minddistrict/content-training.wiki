@@ -32,4 +32,39 @@ If you have this problem you can take the following steps, and for every step ch
 Most of the time when JSHint reports an error and there's nothing wrong with the line reported the problem is in the lines before it. This can be one line up (when you forget a semicolon for example) or a bunch of lines up (when you forgot a curly brace for example).
 
 # I don't understand the error
-First of all: **read the error carefully**, really try to understand each word and the relation between them. These errors can definitely be puzzling sometimes, but they can definitely help you fix your problem.
+**Read the error carefully**, really try to understand each word and the relation between them. These errors can definitely be puzzling sometimes, but they can definitely help you fix your problem.
+
+# Common JavaScript error values
+
+You may get some of the following values when you console.log() a variable. 
+
+## undefined
+This is a very common one. You can get this when you console.log() a variable that has been initialized but does not have a value.
+
+    var foo; // initialized
+    console.log(foo);  // undefined
+
+## NaN
+This means "Not A Number". 
+https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/NaN
+
+## typeof
+It's quite common to mix up the types of a variable. When you have a string instead of a number. To check the "type" of a variable you can use JavaScript's "typeof".
+
+    var foo;
+    foo = 3;
+    console.log(typeof foo);
+
+# What does the error "implied globals" mean?
+This error is given when a variable name is used but never initialized.
+
+    var computations = {
+        animal_liking_total:function(data){
+            // No initialization of total.
+            total = 0;
+            total += data.horses;
+            total += data.cats;
+            total += data.dogs;
+            return total;
+        }
+    };
